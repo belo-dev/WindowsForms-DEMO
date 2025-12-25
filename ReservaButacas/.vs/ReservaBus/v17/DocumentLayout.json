@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C# - Interfaces\\Examen\\ReservaButacas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F8B1963-57DB-4EE0-ABE2-31610EF74B0E}|ReservaBus\\ReservaBus.csproj|c:\\c# - interfaces\\examen\\reservabutacas\\reservabus\\formreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F8B1963-57DB-4EE0-ABE2-31610EF74B0E}|ReservaBus\\ReservaBus.csproj|solutionrelative:reservabus\\formreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F8B1963-57DB-4EE0-ABE2-31610EF74B0E}|ReservaBus\\ReservaBus.csproj|C:\\C# - Interfaces\\Examen\\ReservaButacas\\reservabus\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0F8B1963-57DB-4EE0-ABE2-31610EF74B0E}|ReservaBus\\ReservaBus.csproj|solutionrelative:reservabus\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F8B1963-57DB-4EE0-ABE2-31610EF74B0E}|ReservaBus\\ReservaBus.csproj|C:\\C# - Interfaces\\Examen\\ReservaButacas\\reservabus\\formreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0F8B1963-57DB-4EE0-ABE2-31610EF74B0E}|ReservaBus\\ReservaBus.csproj|solutionrelative:reservabus\\formreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F8B1963-57DB-4EE0-ABE2-31610EF74B0E}|ReservaBus\\ReservaBus.csproj|c:\\c# - interfaces\\examen\\reservabutacas\\reservabus\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F8B1963-57DB-4EE0-ABE2-31610EF74B0E}|ReservaBus\\ReservaBus.csproj|solutionrelative:reservabus\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormPrincipal.cs",
+              "DocumentMoniker": "C:\\C# - Interfaces\\Examen\\ReservaButacas\\ReservaBus\\FormPrincipal.cs",
+              "RelativeDocumentMoniker": "ReservaBus\\FormPrincipal.cs",
+              "ToolTip": "C:\\C# - Interfaces\\Examen\\ReservaButacas\\ReservaBus\\FormPrincipal.cs",
+              "RelativeToolTip": "ReservaBus\\FormPrincipal.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwHMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T18:20:20.431Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\C# - Interfaces\\Examen\\ReservaButacas\\ReservaBus\\FormPrincipal.cs",
+              "RelativeDocumentMoniker": "ReservaBus\\FormPrincipal.cs",
+              "ToolTip": "C:\\C# - Interfaces\\Examen\\ReservaButacas\\ReservaBus\\FormPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ReservaBus\\FormPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T18:18:47.269Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormReserva.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\C# - Interfaces\\Examen\\ReservaButacas\\ReservaBus\\FormReserva.cs",
+              "RelativeDocumentMoniker": "ReservaBus\\FormReserva.cs",
+              "ToolTip": "C:\\C# - Interfaces\\Examen\\ReservaButacas\\ReservaBus\\FormReserva.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ReservaBus\\FormReserva.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T19:09:47.355Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormReserva.cs",
+              "DocumentMoniker": "C:\\C# - Interfaces\\Examen\\ReservaButacas\\ReservaBus\\FormReserva.cs",
+              "RelativeDocumentMoniker": "ReservaBus\\FormReserva.cs",
+              "ToolTip": "C:\\C# - Interfaces\\Examen\\ReservaButacas\\ReservaBus\\FormReserva.cs",
+              "RelativeToolTip": "ReservaBus\\FormReserva.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAwE4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T18:50:06.77Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

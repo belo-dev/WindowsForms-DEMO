@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "ekbRgYPn7O4=",
+  "success": true,
+  "projectFilePath": "C:\\C# - Interfaces\\Examen\\ReservaButacas\\ReservaBus\\ReservaBus.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rafael\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.0\\microsoft.data.sqlite.core.10.0.0.nupkg.sha512",
+    "C:\\Users\\rafael\\.nuget\\packages\\sqlitepclraw.core\\2.1.11\\sqlitepclraw.core.2.1.11.nupkg.sha512",
+    "C:\\Users\\rafael\\.nuget\\packages\\stub.system.data.sqlite.core.netstandard\\1.0.119\\stub.system.data.sqlite.core.netstandard.1.0.119.nupkg.sha512",
+    "C:\\Users\\rafael\\.nuget\\packages\\system.data.sqlite.core\\1.0.119\\system.data.sqlite.core.1.0.119.nupkg.sha512",
+    "C:\\Users\\rafael\\.nuget\\packages\\system.memory\\4.5.3\\system.memory.4.5.3.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error al obtener los datos de vulnerabilidad del paquete: No se puede cargar el índice de servicio del origen https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\C# - Interfaces\\Examen\\ReservaButacas\\ReservaBus\\ReservaBus.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\C# - Interfaces\\Examen\\ReservaButacas\\ReservaBus\\ReservaBus.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

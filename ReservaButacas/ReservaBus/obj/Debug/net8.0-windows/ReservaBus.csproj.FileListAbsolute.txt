@@ -1,0 +1,84 @@
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.exe
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.deps.json
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.runtimeconfig.json
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.dll
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.pdb
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.Form1.resources
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.csproj.GenerateResource.cache
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.GeneratedMSBuildEditorConfig.editorconfig
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.AssemblyInfoInputs.cache
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.AssemblyInfo.cs
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.csproj.CoreCompileInputs.cache
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.dll
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\refint\ReservaBus.dll
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.pdb
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.genruntimeconfig.cache
+\\vmware-host\Shared Folders\Andres DAM\Actividad 2\ReservaBus\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ref\ReservaBus.dll
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.exe
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.deps.json
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.runtimeconfig.json
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.dll
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.pdb
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.Form1.resources
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.csproj.GenerateResource.cache
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.GeneratedMSBuildEditorConfig.editorconfig
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.AssemblyInfoInputs.cache
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.AssemblyInfo.cs
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.csproj.CoreCompileInputs.cache
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.dll
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\refint\ReservaBus.dll
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.pdb
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.genruntimeconfig.cache
+C:\C# - Interfaces\R2\ReservaBus\ReservaBus\obj\Debug\net8.0-windows\ref\ReservaBus.dll
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.exe
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.deps.json
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.runtimeconfig.json
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.dll
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.pdb
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.Form1.resources
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.Reserva.resources
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.csproj.GenerateResource.cache
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.GeneratedMSBuildEditorConfig.editorconfig
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.AssemblyInfoInputs.cache
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.AssemblyInfo.cs
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.csproj.CoreCompileInputs.cache
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.dll
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\refint\ReservaBus.dll
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.pdb
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.genruntimeconfig.cache
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ref\ReservaBus.dll
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\Microsoft.Data.Sqlite.dll
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\SQLitePCLRaw.core.dll
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.csproj.AssemblyReference.cache
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.csproj.Up2Date
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\C# - Interfaces\Invictus\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.exe
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.deps.json
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.runtimeconfig.json
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.dll
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\ReservaBus.pdb
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\Microsoft.Data.Sqlite.dll
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\SQLitePCLRaw.core.dll
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.csproj.AssemblyReference.cache
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.csproj.GenerateResource.cache
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.GeneratedMSBuildEditorConfig.editorconfig
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.AssemblyInfoInputs.cache
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.AssemblyInfo.cs
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.csproj.CoreCompileInputs.cache
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.csproj.Up2Date
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.dll
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\refint\ReservaBus.dll
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.pdb
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.genruntimeconfig.cache
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ref\ReservaBus.dll
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.FormPrincipal.resources
+C:\C# - Interfaces\Examen\ReservaButacas\ReservaBus\obj\Debug\net8.0-windows\ReservaBus.FormReserva.resources
